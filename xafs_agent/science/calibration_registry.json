@@ -1,0 +1,7 @@
+{
+  "schema_version": "xafs-calibration-registry-v1",
+  "id": "paper-mvp-empty-calibration",
+  "records": [],
+  "standard_spectrum_sha256": [],
+  "standard_recipes": []
+}

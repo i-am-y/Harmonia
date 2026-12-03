@@ -1,0 +1,20 @@
+{
+  "sample": {
+    "name": "Co3O4 reference spectrum",
+    "composition": "Co3O4",
+    "absorber": "Co",
+    "edge": "K",
+    "question": "Which local Co–O distances are supported by this fit and its candidate model?",
+    "scenario_kind": "reference_demonstration"
+  },
+  "spectrum": "spectrum.dat",
+  "candidate_cif": "candidate.cif",
+  "fit": {
+    "model_id": "ss_linear_v1",
+    "kmin": 2.0,
+    "kmax": 12.0,
+    "rmin": 1.0,
+    "rmax": 3.0,
+    "kweight": 2
+  }
+}

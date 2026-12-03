@@ -1,0 +1,65 @@
+[project]
+name = "xafs-agent"
+dynamic = ["version"]
+description = "Harmonia for physically constrained EXAFS fitting and evidence-grounded reporting"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "langchain>=0.3.0",
+    "langchain-openai>=0.3.0",
+    "langgraph>=1.2.1,<2",
+    "langgraph-checkpoint-sqlite>=3.0.0,<4",
+    "pydantic>=2.0.0",
+    "python-dotenv>=1.0.0",
+    "numpy>=1.24.0",
+    "scipy>=1.10.0",
+    "pandas>=2.0.0",
+    "lmfit>=1.2.0",
+    "xraylarch>=0.9.0",
+]
+
+[project.optional-dependencies]
+# RAG knowledge layer (Expert retrieval). bge-m3 via sentence-transformers
+# pulls torch (~2GB); the Embedder interface keeps it swappable — a dedicated
+# synchrotron-corpus embedding model is planned.
+rag = [
+    "chromadb>=0.5.0",
+    "sentence-transformers>=2.7.0",
+]
+mcp = [
+    "mcp>=1.12.4,<1.16",
+]
+dev = [
+    "pytest>=8.0.0",
+]
+workbench = [
+    "PyMuPDF>=1.24,<2",
+    "pymatgen>=2025.10.7",
+    "openpyxl>=3.1,<4",
+    "Pillow>=10,<13",
+    "requests>=2.32,<3",
+    "filelock>=3.13,<4",
+    "tokenizers>=0.19,<1",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["xafs_agent*", "mcp_servers*"]
+
+[tool.setuptools.package-data]
+"xafs_agent.science" = ["calibration_registry.json"]
+
+[project.scripts]
+xafs-science-mcp = "mcp_servers.xafs_science_mcp.server:main"
+harmonia-paper = "xafs_agent.workbench.paper:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "xafs_agent.__version__" }
+
+[tool.pytest.ini_options]
+# SI and server-package directories are immutable evidence, not active tests.
+testpaths = ["tests"]
