@@ -1,0 +1,184 @@
+{
+  "release": "1.0",
+  "original_version": "0.7.2",
+  "snapshot_date": "2026-12-04",
+  "source_files": [
+    {
+      "original_file": "ref/__init__.py",
+      "release_file": "src/rlef/__init__.py",
+      "original_sha256": "e1353196f34242bf016f90680e0b265236d104e57fd956b00819529e307065dc"
+    },
+    {
+      "original_file": "ref/__main__.py",
+      "release_file": "src/rlef/__main__.py",
+      "original_sha256": "3c3a5aea5e70eb01aca02a97c1c3db4a9292527d8a1aa4229de0b2b67f0d7320"
+    },
+    {
+      "original_file": "ref/_engine/__init__.py",
+      "release_file": "src/rlef/_engine/__init__.py",
+      "original_sha256": "67e547d4d5c324d10eb28206b7292fae3537ceed4e084e2a5679c4e4a65bf9f9"
+    },
+    {
+      "original_file": "ref/_engine/constants.py",
+      "release_file": "src/rlef/_engine/constants.py",
+      "original_sha256": "26585bd796b6c3e18b8dd9785cee4d003ee9fd28d0cba0347ffd8edb9d462a53"
+    },
+    {
+      "original_file": "ref/_engine/feff_io.py",
+      "release_file": "src/rlef/_engine/feff_io.py",
+      "original_sha256": "f895a2f622062b77c86821babf7d3b508eee5027f9cf2305ff52ec60b35b7953"
+    },
+    {
+      "original_file": "ref/_engine/feffdat_reader.py",
+      "release_file": "src/rlef/_engine/feffdat_reader.py",
+      "original_sha256": "46e9b78abdf2d8f38184c4a5329c8ac762d7b7c4df644b791586534f25706a24"
+    },
+    {
+      "original_file": "ref/_engine/forward_model.py",
+      "release_file": "src/rlef/_engine/forward_model.py",
+      "original_sha256": "1e38c4fc152acc3e72e4db386eac6451c8e5a0d8bd094b4466676beb15155bd2"
+    },
+    {
+      "original_file": "ref/_engine/ft.py",
+      "release_file": "src/rlef/_engine/ft.py",
+      "original_sha256": "f6e4d2a33f8c9940a2287cf089dee17ab9e845477f2e460b0aa6a2baf080c9af"
+    },
+    {
+      "original_file": "ref/api.py",
+      "release_file": "src/rlef/api.py",
+      "original_sha256": "632e49f924fb6a5ae7a5d1c1d70d8eba522deffce96b0a3cb1922ef6f6b7f3e8"
+    },
+    {
+      "original_file": "ref/config.py",
+      "release_file": "src/rlef/config.py",
+      "original_sha256": "57021ef99d95cff61cd925e016f0892053c8f1adb3cf55c951c7fb039f9d7854"
+    },
+    {
+      "original_file": "ref/fitting/__init__.py",
+      "release_file": "src/rlef/fitting/__init__.py",
+      "original_sha256": "98418c1caa51c98ce9b5fb1f4a0a9690fb7f0935371a794756bd3420d1561424"
+    },
+    {
+      "original_file": "ref/fitting/calibration.py",
+      "release_file": "src/rlef/fitting/calibration.py",
+      "original_sha256": "1c7487de08e612d998c3ad553741c6cd3fcae8d1a544dc66ab3b52eb6a594aab"
+    },
+    {
+      "original_file": "ref/fitting/fitter.py",
+      "release_file": "src/rlef/fitting/fitter.py",
+      "original_sha256": "c3e78784547025e52b0a0fc4b76e8d6df16c72e57de3aba7235ccf4dba0cda4e"
+    },
+    {
+      "original_file": "ref/fitting/gates.py",
+      "release_file": "src/rlef/fitting/gates.py",
+      "original_sha256": "134ac35edb97ab013e6419f8a898a01a481a539adc628f867472ac2592c3649d"
+    },
+    {
+      "original_file": "ref/fitting/model.py",
+      "release_file": "src/rlef/fitting/model.py",
+      "original_sha256": "d80bf5bcdb7ec3ee74c9342f46897f2b44f1962ede3d7ede5c5bc1974788e18b"
+    },
+    {
+      "original_file": "ref/fitting/parameterization.py",
+      "release_file": "src/rlef/fitting/parameterization.py",
+      "original_sha256": "1727d0021abd33f1d603c203d7b3cbeea26a09ca2b7bd7cd604687fecff90a82"
+    },
+    {
+      "original_file": "ref/fitting/physics.py",
+      "release_file": "src/rlef/fitting/physics.py",
+      "original_sha256": "0d59689abe4c48857d231b4c0ce306cb9ad1eccc1472ff0997ba44aa69136104"
+    },
+    {
+      "original_file": "ref/fitting/report.py",
+      "release_file": "src/rlef/fitting/report.py",
+      "original_sha256": "e822e3105641de8863075cf08be04f4b58c4f9959a3ac1fe47f5b552bb226ce4"
+    },
+    {
+      "original_file": "ref/fitting/shell_constraints.py",
+      "release_file": "src/rlef/fitting/shell_constraints.py",
+      "original_sha256": "d21d4ebf9691600d5789a2b7d0b106b917305e6e495a1f5bea785922b34f1985"
+    },
+    {
+      "original_file": "ref/main.py",
+      "release_file": "src/rlef/main.py",
+      "original_sha256": "e10851badf83b1b80ac3ec7d930ddd06c9cd56cc207b5789edbc8786dc3dfc9c"
+    },
+    {
+      "original_file": "ref/options.py",
+      "release_file": "src/rlef/options.py",
+      "original_sha256": "0d1defc2148cd2cabad548c5bfececbf4c8df79fc645f0aa8a10c1e2b32eef9e"
+    },
+    {
+      "original_file": "ref/plotting.py",
+      "release_file": "src/rlef/plotting.py",
+      "original_sha256": "770bdba0f204605c5c352d5bb6dc400b5c1c5aff9bb7d351e8d499b9d35deacc"
+    },
+    {
+      "original_file": "ref/preprocess/__init__.py",
+      "release_file": "src/rlef/preprocess/__init__.py",
+      "original_sha256": "d4762f44efb42d5b10f1f9afcb45ee4a847e63cb55d6808883caf13e73450ae5"
+    },
+    {
+      "original_file": "ref/preprocess/diagnostic.py",
+      "release_file": "src/rlef/preprocess/diagnostic.py",
+      "original_sha256": "3d7933ee31e955a6cad1095870973ad43d619e13086f323582d4742114b5e767"
+    },
+    {
+      "original_file": "ref/preprocess/krange.py",
+      "release_file": "src/rlef/preprocess/krange.py",
+      "original_sha256": "c8b378a52a7bed8dbcde812cef1ea2b9b2d5cf616899072da4d91cf79b5d4df9"
+    },
+    {
+      "original_file": "ref/preprocess/pipeline.py",
+      "release_file": "src/rlef/preprocess/pipeline.py",
+      "original_sha256": "b466b2e02eb9eda40624f0b4f6ec99275d2b40ee3f9ff5c5e904788d5da34f57"
+    },
+    {
+      "original_file": "ref/preprocess/reader.py",
+      "release_file": "src/rlef/preprocess/reader.py",
+      "original_sha256": "95555b9e0407c9706442763ce33acf284ba60b80fd33fb3d28888f0e812da85a"
+    },
+    {
+      "original_file": "ref/results.py",
+      "release_file": "src/rlef/results.py",
+      "original_sha256": "10cc44b0f352325b174705a0d7b7725aaf03265969378b9ce7abb5e2d92d3f4a"
+    },
+    {
+      "original_file": "ref/rl/__init__.py",
+      "release_file": "src/rlef/rl/__init__.py",
+      "original_sha256": "dec714777f363178656837725b747e5dfd57da301bbcf2664501e7257a5841b6"
+    },
+    {
+      "original_file": "ref/rl/ppo.py",
+      "release_file": "src/rlef/rl/ppo.py",
+      "original_sha256": "f2ca9a1b668ab59bd6a908e17655932476f9f26e0a5088abfbd8b0063df2de4c"
+    },
+    {
+      "original_file": "ref/rl/search.py",
+      "release_file": "src/rlef/rl/search.py",
+      "original_sha256": "45c036953fc52270de8343f03e4a8e9f6a52a70f989f1ee21cbccbde90829a24"
+    },
+    {
+      "original_file": "ref/runtime.py",
+      "release_file": "src/rlef/runtime.py",
+      "original_sha256": "5b6784b9e32dc9f716a2d208385a936d7c4a3ac32c358fd47ba6d70ef6fef0d0"
+    },
+    {
+      "original_file": "ref/two_step.py",
+      "release_file": "src/rlef/two_step.py",
+      "original_sha256": "804cc01d932014dc99ca2d0b280528791d55906f8b2f95774b1e01735320a798"
+    },
+    {
+      "original_file": "ref/validate.py",
+      "release_file": "src/rlef/validate.py",
+      "original_sha256": "c89c57a1d871966164f6ed4bb965745ed3639aee87008176787d6198e211820e"
+    },
+    {
+      "original_file": "ref/workflow.py",
+      "release_file": "src/rlef/workflow.py",
+      "original_sha256": "4f8437df9563224f0a2248759d7ea3612a2b1926ce2882a8c4889e09e63f8d70"
+    }
+  ],
+  "scope": "Only the ref Python package and three relevant portable test modules were copied. Experimental datasets, caches, remote credentials and benchmark results are not part of the source repository.",
+  "omitted_test_fixtures": "Four parameterized first-shell cases requiring private benchmark CIF files; portable geometry and parameter-binding tests are retained."
+}

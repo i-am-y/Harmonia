@@ -1,0 +1,45 @@
+{
+  "software": "RLEF",
+  "version": "1.0",
+  "author": "Longfei Hu",
+  "license": "MIT",
+  "prepared_date": "2026-12-04",
+  "platform_tested": "Windows, Python 3.13.5, CPU",
+  "environment": "Dedicated venv with system-site-packages; built wheel installed with --no-deps, reusing the existing numerical dependencies. Not a fresh internet dependency resolution.",
+  "dependency_versions": {
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "torch": "2.11.0",
+    "xraylarch": "2025.3.0",
+    "xraydb": "4.5.8",
+    "pymatgen": "2025.6.14",
+    "lmfit": "1.3.4",
+    "matplotlib": "3.10.0",
+    "pytest": "8.3.4"
+  },
+  "tests": {
+    "passed": 43,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "wheel_install_and_CLI": "passed",
+  "installation_doctor": "passed on CPU with Arial and discovered FEFF6L",
+  "citation_schema": "Official Citation File Format 1.2.0 JSON Schema passed",
+  "forward_spectrum_check": {
+    "paths": 2,
+    "parameter_vectors_per_path": 3,
+    "k_points": 301,
+    "device": "cpu",
+    "maximum_absolute_difference": 3.7643499428696714e-16
+  },
+  "not_tested": [
+    "Fresh full dependency installation from the internet",
+    "CUDA execution",
+    "Full scientific fitting campaign",
+    "Hosted GitHub Actions runs",
+    "Linux/macOS runtime"
+  ],
+  "environment_observation": "Tests exited with code 0. The host pyreadline3 package emitted a console-destructor warning at process shutdown.",
+  "original_ref_modified": false
+}

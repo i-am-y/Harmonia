@@ -1,0 +1,6 @@
+include README.md README.zh-CN.md LICENSE CITATION.cff CHANGELOG.md THIRD_PARTY.md CONTRIBUTING.md
+include requirements.txt
+recursive-include docs *.md *.json *.svg
+recursive-include examples *.py *.md *.cif
+recursive-include tests *.py
+global-exclude __pycache__ *.py[cod]

@@ -50,6 +50,12 @@ Progressive memory is enabled by default and stores the index, summaries and tra
 
 Set `"fit_constraints": "bounded"` to use the D-arm solver bounds on path variance and energy offset. The standard-amplitude constraint applies when coordination is fixed in the calibration model. The Co₃O₄ template uses the native solver. Task acceptance remains subject to the scientific gate and the requested-quantity checks.
 
+## Benchmark baseline
+
+[RLEF 1.0](benchmarks/rlef-1.0/) by Longfei Hu is included as a standalone EXAFS fitting baseline.
+Its source uses the [MIT license](benchmarks/rlef-1.0/LICENSE). See the
+[RLEF installation guide](benchmarks/rlef-1.0/docs/installation.md) to run it.
+
 ## Component tests
 
 Run `python -m pytest` to check the input contract, memory access, reviewed-version binding, tokenizer setup and scientific MCP interfaces. The tests generate synthetic fixtures locally. The case template contains configuration only. Operators supply their own runtime inputs, knowledge library and calibration records.
